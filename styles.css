@@ -1,0 +1,159 @@
+﻿:root {
+    --pink-main: #F6AFC2;
+    --pink-soft: #FAD3DE;
+    --pink-accent: #E889AD;
+    --text: #4A2F38;
+    --white: #ffffff;
+}
+
+* {
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+body {
+    margin: 0;
+    font-family: "Poppins", sans-serif;
+    background: var(--pink-soft);
+    color: var(--text);
+}
+
+/* Header */
+header {
+    position: sticky;
+    top: 0;
+    background: var(--pink-main);
+    padding: 1rem 2rem;
+    display: flex;
+    justify-content: space-between;
+}
+
+nav a {
+    margin-left: 1rem;
+    text-decoration: none;
+    color: var(--text);
+}
+
+/* Sections */
+.section {
+    padding: 3rem 8%;
+}
+
+h2 {
+    margin-bottom: 1.5rem;
+}
+
+/* Cards */
+.card {
+    background: var(--white);
+    border-radius: 20px;
+    padding: 1.2rem;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.08);
+}
+
+/* Grids */
+.grid {
+    display: grid;
+    gap: 1.6rem;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+}
+
+/* Hero */
+.hero-card {
+    display: flex;
+    gap: 1.4rem;
+}
+
+/* Books */
+.book-card {
+    display: flex;
+    gap: 1rem;
+    align-items: center;
+}
+
+/* Music */
+.music-columns {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 2rem;
+}
+
+.music-list h3 {
+    margin-bottom: 1rem;
+}
+
+.music-item {
+    display: flex;
+    align-items: center;
+    gap: 0.8rem;
+    padding: 0.6rem 0;
+    border-bottom: 1px solid #f1c6d3;
+}
+
+    .music-item:last-child {
+        border-bottom: none;
+    }
+
+    .music-item img {
+        width: 56px;
+        height: 56px;
+        border-radius: 8px;
+    }
+
+    .music-item p {
+        margin: 0;
+        font-size: 0.85rem;
+        opacity: 0.8;
+    }
+
+/* Memes */
+.meme-card img {
+    width: 160px;
+    height: 160px;
+    border-radius: 12px;
+}
+
+/* Socials */
+.socials {
+    position: fixed;
+    right: 20px;
+    top: 40%;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+    .socials a {
+        background: var(--pink-main);
+        padding: 10px;
+        border-radius: 50%;
+        text-decoration: none;
+        color: var(--text);
+    }
+
+/* Footer */
+footer {
+    background: var(--pink-main);
+    text-align: center;
+    padding: 2rem;
+}
+/* Project images (landscape screenshots) */
+#projects img {
+    width: 220px;
+    height: 140px;
+    object-fit: cover;
+    border-radius: 12px;
+}
+
+/* Book covers (portrait) */
+#books img {
+    width: 90px;
+    height: 140px;
+    object-fit: cover;
+    border-radius: 8px;
+}
+/* Spotify embeds */
+.music-list iframe {
+    border-radius: 12px;
+    margin-bottom: 0.6rem;
+}
